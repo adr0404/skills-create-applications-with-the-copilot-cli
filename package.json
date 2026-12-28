@@ -1,0 +1,13 @@
+{
+  "name": "skills-create-applications-with-the-copilot-cli",
+  "version": "1.0.0",
+  "description": "Basic Node.js calculator operations",
+  "main": "src/calculator.js",
+  "scripts": {
+    "test": "jest",
+    "calculator": "node src/cli.js"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
